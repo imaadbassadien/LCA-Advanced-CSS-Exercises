@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Premium Products Showcase</title>
+    <link rel="stylesheet" href="week5_ex03_style.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Loading Screen -->
+    <div class="loader-container">
+      <div class="loading-spinner"></div>
+      <p class="loading-text">Loading Products...</p>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo"><i class="fas fa-store"></i> ShopPro</div>
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#products" class="nav-link">Products</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-bg-animation"></div>
+      <div class="hero-content">
+        <h1 class="hero-title slide-in">Discover Premium Products</h1>
+        <p class="hero-subtitle slide-in">
+          Quality you can trust, innovation you love
+        </p>
+        <button class="cta-button pulse">Shop Now</button>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="products" class="products-section">
+      <div class="container">
+        <h2 class="section-title slide-in">Featured Products</h2>
+        <div class="products-grid">
+          <div class="product-card slide-in" style="--delay: 0.1s">
+            <div class="card-image">
+              <i class="fas fa-laptop"></i>
+            </div>
+            <div class="card-content">
+              <h3>UltraBook Pro</h3>
+              <p>Lightning-fast performance with 16GB RAM</p>
+              <div class="price">$1,299</div>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="product-card slide-in" style="--delay: 0.2s">
+            <div class="card-image">
+              <i class="fas fa-headphones"></i>
+            </div>
+            <div class="card-content">
+              <h3>AudioMaster</h3>
+              <p>Premium noise-cancelling headphones</p>
+              <div class="price">$299</div>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="product-card slide-in" style="--delay: 0.3s">
+            <div class="card-image">
+              <i class="fas fa-watch"></i>
+            </div>
+            <div class="card-content">
+              <h3>SmartWatch X1</h3>
+              <p>Health tracking & notifications</p>
+              <div class="price">$399</div>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="product-card slide-in" style="--delay: 0.4s">
+            <div class="card-image">
+              <i class="fas fa-camera"></i>
+            </div>
+            <div class="card-content">
+              <h3>ProCamera 4K</h3>
+              <p>Professional 4K video recording</p>
+              <div class="price">$899</div>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="product-card slide-in" style="--delay: 0.5s">
+            <div class="card-image">
+              <i class="fas fa-gamepad"></i>
+            </div>
+            <div class="card-content">
+              <h3>GamerPad Elite</h3>
+              <p>Wireless gaming controller</p>
+              <div class="price">$149</div>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="product-card slide-in" style="--delay: 0.6s">
+            <div class="card-image">
+              <i class="fas fa-chair"></i>
+            </div>
+            <div class="card-content">
+              <h3>ErgoChair Pro</h3>
+              <p>Ergonomic office chair</p>
+              <div class="price">$599</div>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
