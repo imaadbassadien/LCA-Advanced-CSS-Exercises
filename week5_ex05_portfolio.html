@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Imaad Bassadien | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="week5_ex05_style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero" id="home">
+        <nav class="navbar" aria-label="Primary">
+          <a class="logo" href="#home">Imaad Bassadien</a>
+          <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="hero-content">
+          <p class="eyebrow">Front-End Developer</p>
+          <h1>Imaad Bassadien</h1>
+          <p class="tagline">
+            I design clean, responsive websites that feel modern and easy to
+            use.
+          </p>
+          <a class="cta-button" href="#projects">View My Work</a>
+        </div>
+      </header>
+
+      <main class="content">
+        <section class="about section" id="about">
+          <div class="section-heading">
+            <h2>About Me</h2>
+          </div>
+          <div class="about-grid">
+            <img
+              class="profile-image"
+              src="me.jpg"
+              alt="Placeholder profile image"
+            />
+            <div class="about-text">
+              <p>
+                I am a passionate web developer who enjoys building polished,
+                accessible, and user-friendly digital experiences. I focus on
+                turning ideas into responsive interfaces that work well on every
+                device.
+              </p>
+              <p>
+                My goal is to create websites that are visually appealing, easy
+                to navigate, and built with clean code.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="skills section" id="skills">
+          <div class="section-heading">
+            <h2>Skills</h2>
+          </div>
+          <div class="skills-list">
+            <span class="skill">HTML5</span>
+            <span class="skill">CSS3</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">Responsive Design</span>
+            <span class="skill">Git</span>
+            <span class="skill">UI Design</span>
+          </div>
+        </section>
+
+        <section class="projects section" id="projects">
+          <div class="section-heading">
+            <h2>Projects</h2>
+          </div>
+          <div class="project-grid">
+            <article class="project-card">
+              <h3>Project One</h3>
+              <p>
+                A responsive landing page designed to showcase a product or
+                service.
+              </p>
+              <a href="#">View Project</a>
+            </article>
+
+            <article class="project-card">
+              <h3>Project Two</h3>
+              <p>
+                An interactive portfolio layout built with clean structure and
+                styling.
+              </p>
+              <a href="#">View Project</a>
+            </article>
+
+            <article class="project-card">
+              <h3>Project Three</h3>
+              <p>
+                A modern business website concept with clear sections and strong
+                hierarchy.
+              </p>
+              <a href="#">View Project</a>
+            </article>
+
+            <article class="project-card">
+              <h3>Project Four</h3>
+              <p>
+                A simple app interface mockup focused on usability and mobile
+                responsiveness.
+              </p>
+              <a href="#">View Project</a>
+            </article>
+          </div>
+        </section>
+
+        <section class="contact section" id="contact">
+          <div class="section-heading">
+            <h2>Contact</h2>
+          </div>
+          <form class="contact-form">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" />
+
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Your email"
+            />
+
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Your message"
+            ></textarea>
+
+            <button type="submit">Send Message</button>
+          </form>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>Your Name © <span id="current-year"></span></p>
+      </footer>
+    </div>
+
+    <script>
+      document.getElementById("current-year").textContent =
+        new Date().getFullYear();
+    </script>
+  </body>
+</html>
